@@ -19,6 +19,7 @@ int Get_rankoder(char *rank){
 			return i;
 		}
 	}
+	return -1;
 }
 
 int Get_typeoder(char *rank){
@@ -28,6 +29,7 @@ int Get_typeoder(char *rank){
 			return i;
 		}
 	}
+	return -1;
 }
 
 int main(){
